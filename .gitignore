@@ -1,0 +1,12 @@
+node_modules
+dist
+out
+build
+.gemini
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+original-cli-code
+original-cli-core-code

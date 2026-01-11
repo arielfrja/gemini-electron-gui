@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "c:\\Users\\ariel\\programs\\gemini-electron-gui\\logs\\.9341e491c0bf2be45f6a267794b9b97fa3674aba-audit.json",
+    "files": [
+        {
+            "date": 1768129368124,
+            "name": "c:\\Users\\ariel\\programs\\gemini-electron-gui\\logs\\mcp-puppeteer-2026-01-11.log",
+            "hash": "45c1e5924cfa56c9b3cad972629229638cc860e51269a634722b3984ab77da6d"
+        }
+    ],
+    "hashType": "sha256"
+}
